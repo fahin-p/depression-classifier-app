@@ -1,7 +1,3 @@
-[![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/fahin-one/depression-classifier)
-
-<img src="demo.gif" alt="Depression Classifier Demo" width="600">
-
 ---
 title: Depression Severity Classifier
 emoji: 🧠
@@ -14,6 +10,11 @@ pinned: false
 license: other
 ---
 
+
+[![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/fahin-one/depression-classifier)
+
+<img src="demo.gif" alt="Depression Classifier Demo" width="600">
+  
 # Depression Severity Classifier with Explainable AI
 
 This project is an interactive tool for classifying the severity of depression from text. It uses a fine-tuned **RoBERTa** model to achieve high accuracy and integrates **LIME (Local Interpretable Model-agnostic Explanations)** to explain *why* a prediction was made.
