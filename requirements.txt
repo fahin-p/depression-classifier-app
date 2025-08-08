@@ -1,6 +1,6 @@
-gradio
 torch
 transformers
-lime
+gradio==3.48.0
 scikit-learn
-numpy
+lime
+pandas

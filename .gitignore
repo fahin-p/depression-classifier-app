@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Gradio cache
+.gradio/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE/Editor specific files
+.idea/
+.vscode/
